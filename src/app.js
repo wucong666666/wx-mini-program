@@ -120,7 +120,7 @@ Charts.prototype.scrollEnd = function (e) {
         this.scrollOption.distance = 0;
     }
 
-    console.log(123);
+    console.log(1234);
 }
 
 export default Charts;
